@@ -1,0 +1,244 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Aqua Bites Design System - Ocean to Table */
+
+@layer base {
+  :root {
+    /* Ocean-inspired color palette */
+    --background: 200 20% 98%;
+    --foreground: 210 50% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 50% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 50% 10%;
+
+    /* Deep Ocean Blue */
+    --primary: 199 89% 48%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Fresh Teal */
+    --secondary: 173 58% 39%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Muted Ocean */
+    --muted: 200 20% 94%;
+    --muted-foreground: 210 20% 40%;
+
+    /* Accent Coral/Orange */
+    --accent: 24 95% 53%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 200 30% 88%;
+    --input: 200 30% 88%;
+    --ring: 199 89% 48%;
+
+    --radius: 0.75rem;
+
+    /* Custom Ocean Colors */
+    --ocean-50: 200 100% 97%;
+    --ocean-100: 200 96% 90%;
+    --ocean-200: 200 94% 80%;
+    --ocean-500: 199 89% 48%;
+    --ocean-600: 200 90% 39%;
+    --ocean-700: 201 90% 32%;
+    --ocean-900: 202 80% 16%;
+
+    /* Teal/Aqua */
+    --teal-50: 166 76% 97%;
+    --teal-400: 170 76% 48%;
+    --teal-500: 173 58% 39%;
+    --teal-600: 175 60% 32%;
+
+    /* Coral Accent */
+    --coral-400: 27 96% 61%;
+    --coral-500: 24 95% 53%;
+    --coral-600: 21 90% 48%;
+
+    /* Fresh Green */
+    --fresh: 158 64% 40%;
+    --fresh-foreground: 0 0% 100%;
+
+    /* Gradients */
+    --gradient-ocean: linear-gradient(135deg, hsl(var(--ocean-600)) 0%, hsl(var(--teal-500)) 50%, hsl(var(--ocean-500)) 100%);
+    --gradient-hero: linear-gradient(180deg, hsl(var(--ocean-900)) 0%, hsl(var(--ocean-700)) 50%, hsl(var(--teal-600)) 100%);
+    --gradient-cta: linear-gradient(135deg, hsl(var(--coral-500)) 0%, hsl(var(--coral-600)) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(var(--ocean-50)) 100%);
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -4px hsl(var(--ocean-500) / 0.15);
+    --shadow-medium: 0 8px 30px -8px hsl(var(--ocean-500) / 0.2);
+    --shadow-glow: 0 0 40px hsl(var(--ocean-500) / 0.3);
+    --shadow-coral: 0 4px 20px -4px hsl(var(--coral-500) / 0.4);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 202 80% 8%;
+    --foreground: 200 20% 95%;
+
+    --card: 202 70% 12%;
+    --card-foreground: 200 20% 95%;
+
+    --popover: 202 70% 12%;
+    --popover-foreground: 200 20% 95%;
+
+    --primary: 199 89% 55%;
+    --primary-foreground: 202 80% 8%;
+
+    --secondary: 173 58% 45%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 202 50% 18%;
+    --muted-foreground: 200 20% 65%;
+
+    --accent: 24 95% 58%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 202 50% 20%;
+    --input: 202 50% 20%;
+    --ring: 199 89% 55%;
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer utilities {
+  .text-gradient-ocean {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-ocean);
+  }
+
+  .bg-gradient-ocean {
+    background-image: var(--gradient-ocean);
+  }
+
+  .bg-gradient-hero {
+    background-image: var(--gradient-hero);
+  }
+
+  .bg-gradient-cta {
+    background-image: var(--gradient-cta);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .shadow-coral {
+    box-shadow: var(--shadow-coral);
+  }
+}
+
+/* Wave animation */
+@keyframes wave {
+  0%, 100% {
+    transform: translateX(0) translateY(0);
+  }
+  25% {
+    transform: translateX(-5px) translateY(-3px);
+  }
+  50% {
+    transform: translateX(0) translateY(-5px);
+  }
+  75% {
+    transform: translateX(5px) translateY(-3px);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px hsl(var(--coral-500) / 0.4);
+  }
+  50% {
+    box-shadow: 0 0 40px hsl(var(--coral-500) / 0.6);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-wave {
+  animation: wave 3s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    hsl(var(--ocean-100)) 0%,
+    hsl(var(--ocean-50)) 50%,
+    hsl(var(--ocean-100)) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+}
